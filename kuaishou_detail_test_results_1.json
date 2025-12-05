@@ -1,0 +1,2111 @@
+{
+  "endpoint": "http://43.137.12.144:4327/detail/",
+  "started_at": "2025-11-27T01:55:23.017429Z",
+  "aggregate": {
+    "total": 150,
+    "success": 0,
+    "error": 150
+  },
+  "logs": [
+    {
+      "ts": "2025-11-27T01:55:27.015599Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3997,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 01:54:33"
+      }
+    },
+    {
+      "ts": "2025-11-27T01:59:32.001751Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4983,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 01:58:38"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:03:35.712814Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3699,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:02:42"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:07:40.674026Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4957,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:06:47"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:11:44.039456Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3363,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:10:50"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:15:47.638493Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3596,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:14:54"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:19:51.390573Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3749,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:18:57"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:23:55.806642Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4399,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:23:02"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:27:59.266705Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3456,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:27:05"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:32:03.274922Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4005,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:31:09"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:36:07.281939Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3994,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:35:13"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:40:11.087643Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3802,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:39:17"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:44:14.182017Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3082,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:43:20"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:48:18.077259Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3892,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:47:24"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:52:22.209959Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4127,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:51:28"
+      }
+    },
+    {
+      "ts": "2025-11-27T02:56:25.977522Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3764,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:55:32"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:00:30.604261Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4592,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 02:59:36"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:04:34.501863Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3894,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:03:40"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:08:38.371684Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3860,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:07:44"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:12:42.116773Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3737,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:11:48"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:16:46.048790Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3911,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:15:52"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:20:49.987647Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3923,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:19:56"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:24:54.109607Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4108,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:24:00"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:28:58.008872Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3894,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:28:04"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:33:01.561119Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3545,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:32:07"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:37:05.847359Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4281,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:36:12"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:41:10.006382Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4156,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:40:16"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:45:13.132455Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3107,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:44:19"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:49:18.183668Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 5039,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:48:24"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:53:22.007690Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3818,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:52:28"
+      }
+    },
+    {
+      "ts": "2025-11-27T03:57:25.189454Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3179,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 03:56:31"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:01:28.368569Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3164,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:00:34"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:05:32.582394Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4207,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:04:38"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:09:35.858663Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3269,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:08:42"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:13:39.842057Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3980,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:12:46"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:17:43.511543Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3658,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:16:49"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:21:47.406367Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3891,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:20:53"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:25:51.234489Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3813,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:24:57"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:29:54.331714Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3093,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:29:00"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:33:58.467698Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4132,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:33:04"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:38:01.623654Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3132,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:37:07"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:42:08.976966Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7349,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:41:15"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:46:13.273635Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4292,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:45:19"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:50:16.906195Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3624,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:49:23"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:54:20.381795Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3472,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:53:26"
+      }
+    },
+    {
+      "ts": "2025-11-27T04:58:23.960092Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3575,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 04:57:30"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:02:26.750034Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2786,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:01:33"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:06:30.309841Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3544,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:05:36"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:10:37.649188Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7325,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:09:43"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:14:41.942430Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4289,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:13:48"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:18:45.917710Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3967,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:17:52"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:22:50.164800Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4237,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:21:56"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:26:53.722614Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3554,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:26:00"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:30:57.915522Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4190,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:30:04"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:35:04.920016Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 6999,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:34:11"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:39:12.288092Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7363,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:38:18"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:43:16.113483Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3817,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:42:22"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:47:19.189236Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3072,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:46:25"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:51:22.637015Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3441,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:50:28"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:55:25.976947Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3335,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:54:32"
+      }
+    },
+    {
+      "ts": "2025-11-27T05:59:33.673994Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7693,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 05:58:39"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:03:37.032004Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3348,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:02:43"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:07:40.573899Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3508,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:06:46"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:11:43.399142Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2809,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:10:49"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:15:47.339744Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3929,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:14:53"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:19:55.077647Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7727,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:19:01"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:23:57.800437Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2718,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:23:04"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:28:01.711546Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3891,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:27:07"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:32:05.697930Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3972,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:31:11"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:36:09.410643Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3708,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:35:15"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:40:17.175090Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7746,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:39:23"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:44:20.749103Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3568,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:43:26"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:48:25.338838Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4584,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:47:31"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:52:29.350390Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4007,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:51:35"
+      }
+    },
+    {
+      "ts": "2025-11-27T06:56:33.420425Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4064,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:55:39"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:00:36.641882Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3214,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 06:59:42"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:04:40.303727Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3657,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:03:46"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:08:43.313311Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2988,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:07:49"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:12:47.972755Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4642,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:11:54"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:16:51.653934Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3673,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:15:57"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:20:58.944327Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7286,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:20:05"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:25:03.143486Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4195,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:24:09"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:29:05.937236Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2775,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:28:12"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:33:10.420276Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4478,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:32:16"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:37:13.862397Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3435,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:36:20"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:41:16.817826Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2934,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:40:22"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:45:19.981912Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3154,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:44:26"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:49:22.989099Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2996,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:48:29"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:53:26.709441Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3703,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:52:32"
+      }
+    },
+    {
+      "ts": "2025-11-27T07:57:30.033951Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3318,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 07:56:36"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:01:34.032682Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3993,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:00:40"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:05:37.556540Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3506,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:04:43"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:09:40.729908Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3157,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:08:46"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:13:44.855622Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4107,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:12:50"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:17:48.684798Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3813,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:16:54"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:21:52.444500Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3744,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:20:58"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:25:55.908734Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3459,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:25:02"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:29:59.509577Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3596,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:29:05"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:34:03.109523Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3580,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:33:09"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:38:07.355149Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4239,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:37:13"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:42:10.974751Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3614,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:41:17"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:46:14.383216Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3403,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:45:20"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:50:17.514180Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3119,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:49:23"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:54:20.845778Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3312,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:53:26"
+      }
+    },
+    {
+      "ts": "2025-11-27T08:58:23.980193Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3124,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 08:57:30"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:02:27.232730Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3248,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:01:33"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:06:30.758221Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3521,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:05:36"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:10:34.544523Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3782,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:09:40"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:14:37.660266Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3106,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:13:43"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:18:40.967024Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3302,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:17:47"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:22:44.045066Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3073,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:21:50"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:26:47.950838Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3900,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:25:54"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:30:51.276098Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3319,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:29:57"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:34:55.229015Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3935,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:34:01"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:38:59.163366Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3913,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:38:05"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:43:02.968259Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3782,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:42:09"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:47:06.099089Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3126,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:46:12"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:51:09.978716Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3858,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:50:16"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:55:13.414986Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3422,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:54:19"
+      }
+    },
+    {
+      "ts": "2025-11-27T09:59:16.428344Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3004,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 09:58:22"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:03:20.353819Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3915,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:02:26"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:07:23.522101Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3150,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:06:29"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:11:26.986497Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3456,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:10:33"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:15:35.388818Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 8397,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:14:41"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:19:39.518697Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4125,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:18:45"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:23:43.362692Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3839,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:22:49"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:27:46.473487Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3106,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:26:52"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:31:49.890450Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3399,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:30:55"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:35:53.100532Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3199,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:34:59"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:39:56.416669Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3299,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:39:02"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:44:04.070617Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7649,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:43:10"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:48:07.342593Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3268,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:47:13"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:52:10.997807Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3649,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:51:17"
+      }
+    },
+    {
+      "ts": "2025-11-27T10:56:14.072303Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3055,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:55:20"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:00:17.762054Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3684,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 10:59:23"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:04:21.955054Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4181,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:03:27"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:08:25.071905Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3111,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:07:31"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:12:29.424511Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 4346,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:11:35"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:16:33.146071Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3717,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:15:39"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:20:36.233510Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3082,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:19:42"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:24:40.070505Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3826,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:23:46"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:28:47.225471Z",
+      "text": "https://www.kuaishou.com/f/X-82dndtP4Iyl1fl",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7150,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:27:53"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:32:51.012212Z",
+      "text": "https://www.kuaishou.com/f/X5ij1l4RVKer3SK",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3772,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:31:57"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:36:58.018998Z",
+      "text": "https://www.kuaishou.com/f/X3rWziPWnKA01ta",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 7000,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:36:04"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:41:06.136143Z",
+      "text": "https://www.kuaishou.com/f/X68xNSUPI1Fm10k",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 8111,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:40:12"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:45:08.987049Z",
+      "text": "https://www.kuaishou.com/f/X9cfV6Ah1PNi1qe",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 2841,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:44:14"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:49:12.949795Z",
+      "text": "https://www.kuaishou.com/f/X-9nf2DfmNDpm13I",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3951,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:48:18"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:53:16.305974Z",
+      "text": "https://www.kuaishou.com/f/X5XwUKpuNZDD3sX",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3349,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:52:22"
+      }
+    },
+    {
+      "ts": "2025-11-27T11:57:19.990510Z",
+      "text": "https://www.kuaishou.com/f/XCnDOM4BayDkos",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3672,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 11:56:25"
+      }
+    },
+    {
+      "ts": "2025-11-27T12:01:23.267746Z",
+      "text": "https://www.kuaishou.com/f/X-8nqbQeLz5Am1aI",
+      "status_code": 200,
+      "message": "Failed to retrieve works data",
+      "success": false,
+      "elapsed_ms": 3271,
+      "response_body": {
+        "message": "Failed to retrieve works data",
+        "params": {},
+        "data": null,
+        "time": "2025-11-27 12:00:29"
+      }
+    }
+  ]
+}

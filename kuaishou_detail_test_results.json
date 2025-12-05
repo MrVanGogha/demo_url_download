@@ -1,0 +1,41 @@
+{
+  "endpoint": "http://36.248.221.206:4327/detail/",
+  "started_at": "2025-12-05T08:40:23.450245Z",
+  "aggregate": {
+    "total": 1,
+    "success": 1,
+    "error": 0
+  },
+  "logs": [
+    {
+      "ts": "2025-12-05T08:40:27.036889Z",
+      "text": "https://www.kuaishou.com/f/XaLbwRYnojVT1dZ",
+      "status_code": 200,
+      "message": "Successfully fetched works data!",
+      "success": true,
+      "elapsed_ms": 3585,
+      "response_body": {
+        "message": "Successfully fetched works data!",
+        "params": {},
+        "data": {
+          "collection_time": "2025-12-05_08:39:24",
+          "photoType": "Video",
+          "detailID": "3xhtuz5zgbhsinu",
+          "caption": "#邓丽吹不散的是回忆",
+          "coverUrl": "https://p5.a.yximgs.com/upic/2025/11/08/11/BMjAyNTExMDgxMTU5MjZfMTQ0NTg5MzkxMF8xNzkzNDA1NDg2OTRfMV8z_Bc88525c50a6ac45a7a05b9d6ca068351.jpg?tag=1-1764923962-xpcwebdetail-0-uhrgl09vw0-a8ab836f6621f162&clientCacheKey=3xhtuz5zgbhsinu.jpg&di=24f8ddce&bp=10004",
+          "duration": 456,
+          "realLikeCount": 91043,
+          "download": "https://k0u24yf8y1dy7z.djvod.ndcimgs.com/upic/2025/11/08/11/BMjAyNTExMDgxMTU5MjZfMTQ0NTg5MzkxMF8xNzkzNDA1NDg2OTRfMV8z_b_B27df7dd4db42e9a636ede29a85913790.mp4?tag=1-1764923962-unknown-0-vfinnhwrmp-1694b73638e54f3a&provider=self&clientCacheKey=3xhtuz5zgbhsinu_b.mp4&di=24f8ddce&bp=10004&x-ks-ptid=179340548694&kwai-not-alloc=self-cdn&kcdntag=p:Fujian;i:ChinaUnicom;ft:UNKNOWN;h:COLD;pn:kuaishouVideoProjection&ocid=20&tt=b&ss=vps",
+          "timestamp": "2025-11-08_04:00:33",
+          "viewCount": "441.3万",
+          "shareCount": -1,
+          "commentCount": -1,
+          "authorID": "3xmh44prb3uxww9",
+          "name": "我是一客家人",
+          "userSex": "未知"
+        },
+        "time": "2025-12-05 08:39:24"
+      }
+    }
+  ]
+}

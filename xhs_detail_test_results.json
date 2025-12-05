@@ -1,0 +1,59 @@
+{
+  "endpoint": "http://43.137.12.144:4326/xhs/detail",
+  "started_at": "2025-12-05T08:40:38.552232Z",
+  "aggregate": {
+    "total": 1,
+    "success": 1,
+    "error": 0
+  },
+  "logs": [
+    {
+      "ts": "2025-12-05T08:40:41.864051Z",
+      "url": "https://www.xiaohongshu.com/discovery/item/687f1435000000001202caa0?source=webshare&xhsshare=pc_web&xsec_token=ABgIiyubjDRthwnpeaKu-lhVQCQQd23HcARO0ZrJKasCc=&xsec_source=pc_share",
+      "status_code": 200,
+      "message": "获取小红书作品数据成功",
+      "success": true,
+      "elapsed_ms": 3297,
+      "response_body": {
+        "message": "获取小红书作品数据成功",
+        "params": {
+          "url": "https://www.xiaohongshu.com/discovery/item/687f1435000000001202caa0?source=webshare&xhsshare=pc_web&xsec_token=ABgIiyubjDRthwnpeaKu-lhVQCQQd23HcARO0ZrJKasCc=&xsec_source=pc_share",
+          "download": false,
+          "index": null,
+          "cookie": null,
+          "proxy": null,
+          "skip": false
+        },
+        "data": {
+          "收藏数量": "10+",
+          "评论数量": "10+",
+          "分享数量": "10+",
+          "点赞数量": "10+",
+          "作品标签": "今天干点啥 小红书明星兴趣养成企划 明星不止AB面 我的人生vlog 氛围感",
+          "作品ID": "687f1435000000001202caa0",
+          "作品链接": "https://www.xiaohongshu.com/explore/687f1435000000001202caa0",
+          "作品标题": "接电话📲",
+          "作品描述": "#今天干点啥[话题]# #小红书明星兴趣养成企划[话题]# #明星不止AB面[话题]# #我的人生vlog[话题]# #氛围感[话题]#",
+          "作品类型": "视频",
+          "发布时间": "2025-07-22_04:31:49",
+          "最后更新时间": "2025-07-22_04:31:49",
+          "时间戳": 1753158709.0,
+          "作者昵称": "葛鑫怡",
+          "作者ID": "5dd954fc0000000001005571",
+          "作者链接": "https://www.xiaohongshu.com/user/profile/5dd954fc0000000001005571",
+          "下载地址": [
+            "https://sns-video-bd.xhscdn.com/pre_post/1040g0cg31k760fgv322g5nepaju08lbhslkjoig"
+          ],
+          "直链地址": [
+            "http://sns-video-hs.xhscdn.com/stream/1/110/258/01e87f14347032fd01037001983067a554_258.mp4"
+          ],
+          "时长": 46,
+          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512051639/57b3121fbc2a29b8bc9b2a4598321034/1040g2sg31k760fh7j0e05nepaju08lbhdb2lgt0!nd_prv_wlteh_webp_3",
+          "动图地址": [
+            null
+          ]
+        }
+      }
+    }
+  ]
+}
