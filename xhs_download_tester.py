@@ -47,7 +47,7 @@ def post_json(endpoint, payload, headers, timeout):
         return None, '', int((t1 - t0) * 1000), str(e)
 
 def main():
-    list_path = r'd:\multi_modal\demo_url_download\xiaohongshu.json'
+    list_path = os.path.join(os.path.dirname(__file__), 'xiaohongshu.json')
     endpoint = 'http://43.137.12.144:4326/xhs/detail'
     result_dir = os.path.dirname(list_path)
     current_date = datetime.datetime.now().date()
