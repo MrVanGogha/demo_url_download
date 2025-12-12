@@ -1,19 +1,19 @@
 {
   "endpoint": "http://43.137.12.144:4326/xhs/detail",
-  "started_at": "2025-12-05T08:40:38.552232Z",
+  "started_at": "2025-12-09T01:44:50.513490Z",
   "aggregate": {
-    "total": 1,
-    "success": 1,
+    "total": 6,
+    "success": 6,
     "error": 0
   },
   "logs": [
     {
-      "ts": "2025-12-05T08:40:41.864051Z",
+      "ts": "2025-12-09T01:44:53.318373Z",
       "url": "https://www.xiaohongshu.com/discovery/item/687f1435000000001202caa0?source=webshare&xhsshare=pc_web&xsec_token=ABgIiyubjDRthwnpeaKu-lhVQCQQd23HcARO0ZrJKasCc=&xsec_source=pc_share",
       "status_code": 200,
       "message": "获取小红书作品数据成功",
       "success": true,
-      "elapsed_ms": 3297,
+      "elapsed_ms": 2804,
       "response_body": {
         "message": "获取小红书作品数据成功",
         "params": {
@@ -45,12 +45,268 @@
             "https://sns-video-bd.xhscdn.com/pre_post/1040g0cg31k760fgv322g5nepaju08lbhslkjoig"
           ],
           "直链地址": [
-            "http://sns-video-hs.xhscdn.com/stream/1/110/258/01e87f14347032fd01037001983067a554_258.mp4"
+            "http://sns-video-bd.xhscdn.com/stream/1/110/258/01e87f14347032fd01037001983067a554_258.mp4"
           ],
           "时长": 46,
-          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512051639/57b3121fbc2a29b8bc9b2a4598321034/1040g2sg31k760fh7j0e05nepaju08lbhdb2lgt0!nd_prv_wlteh_webp_3",
+          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512090943/b3a3c1feb15d760b5c66f2a5c3b22fa3/1040g2sg31k760fh7j0e05nepaju08lbhdb2lgt0!nd_prv_wlteh_webp_3",
           "动图地址": [
             null
+          ]
+        }
+      }
+    },
+    {
+      "ts": "2025-12-09T01:45:56.886085Z",
+      "url": "https://www.xiaohongshu.com/discovery/item/682471340000000012001226?source=webshare&xhsshare=pc_web&xsec_token=ABAHwnac9gILLeJyXup9w09GbFIrTqJRXChel5EAbsos4=&xsec_source=pc_share",
+      "status_code": 200,
+      "message": "获取小红书作品数据成功",
+      "success": true,
+      "elapsed_ms": 3552,
+      "response_body": {
+        "message": "获取小红书作品数据成功",
+        "params": {
+          "url": "https://www.xiaohongshu.com/discovery/item/682471340000000012001226?source=webshare&xhsshare=pc_web&xsec_token=ABAHwnac9gILLeJyXup9w09GbFIrTqJRXChel5EAbsos4=&xsec_source=pc_share",
+          "download": false,
+          "index": null,
+          "cookie": null,
+          "proxy": null,
+          "skip": false
+        },
+        "data": {
+          "收藏数量": "10+",
+          "评论数量": "10+",
+          "分享数量": "8",
+          "点赞数量": "10+",
+          "作品标签": "IF生活说 生活line 明星不止AB面 太阳会把假期晒成彩色 吾悦五月",
+          "作品ID": "682471340000000012001226",
+          "作品链接": "https://www.xiaohongshu.com/explore/682471340000000012001226",
+          "作品标题": "夏天的味道",
+          "作品描述": "#IF生活说[话题]#  #生活line[话题]# #明星不止AB面[话题]# #太阳会把假期晒成彩色[话题]# #吾悦五月[话题]#",
+          "作品类型": "视频",
+          "发布时间": "2025-05-14_10:32:20",
+          "最后更新时间": "2025-05-14_10:32:20",
+          "时间戳": 1747218740.0,
+          "作者昵称": "葛鑫怡",
+          "作者ID": "5dd954fc0000000001005571",
+          "作者链接": "https://www.xiaohongshu.com/user/profile/5dd954fc0000000001005571",
+          "下载地址": [
+            "https://sns-video-bd.xhscdn.com/1040g2so31hf91ufjjs005nepaju08lbhudlrh40"
+          ],
+          "直链地址": [
+            "http://sns-video-bd.xhscdn.com/stream/79/110/258/01e8247133792c754f03700196ce5a8ea1_258.mp4"
+          ],
+          "时长": 23,
+          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512090944/a6f78b15fcbbcf3fd0e98c192bd71921/1040g2sg31hf91ufn3ie05nepaju08lbhj5jira8!nd_prv_wlteh_webp_3",
+          "动图地址": [
+            null
+          ]
+        }
+      }
+    },
+    {
+      "ts": "2025-12-09T01:47:01.116862Z",
+      "url": "https://www.xiaohongshu.com/discovery/item/68188c850000000012004391?source=webshare&xhsshare=pc_web&xsec_token=ABHJAWBlDMKNEViOs2-scfH_tXRW6P4XC5u-qWjwSbhQU=&xsec_source=pc_share",
+      "status_code": 200,
+      "message": "获取小红书作品数据成功",
+      "success": true,
+      "elapsed_ms": 4228,
+      "response_body": {
+        "message": "获取小红书作品数据成功",
+        "params": {
+          "url": "https://www.xiaohongshu.com/discovery/item/68188c850000000012004391?source=webshare&xhsshare=pc_web&xsec_token=ABHJAWBlDMKNEViOs2-scfH_tXRW6P4XC5u-qWjwSbhQU=&xsec_source=pc_share",
+          "download": false,
+          "index": null,
+          "cookie": null,
+          "proxy": null,
+          "skip": false
+        },
+        "data": {
+          "收藏数量": "10+",
+          "评论数量": "10+",
+          "分享数量": "5",
+          "点赞数量": "10+",
+          "作品标签": "生活line IF生活说 明星不止AB面 太阳会把假期晒成彩色 五一旅游 五一去哪玩",
+          "作品ID": "68188c850000000012004391",
+          "作品链接": "https://www.xiaohongshu.com/explore/68188c850000000012004391",
+          "作品标题": "你们都去哪玩啦～",
+          "作品描述": "#生活line[话题]# #IF生活说[话题]# #明星不止AB面[话题]# #太阳会把假期晒成彩色[话题]# #五一旅游[话题]# #五一去哪玩[话题]#",
+          "作品类型": "视频",
+          "发布时间": "2025-05-05_10:01:41",
+          "最后更新时间": "2025-05-05_10:01:41",
+          "时间戳": 1746439301.0,
+          "作者昵称": "葛鑫怡",
+          "作者ID": "5dd954fc0000000001005571",
+          "作者链接": "https://www.xiaohongshu.com/user/profile/5dd954fc0000000001005571",
+          "下载地址": [
+            "https://sns-video-bd.xhscdn.com/1040g2so31h3lcida3q005nepaju08lbh9nk4a98"
+          ],
+          "直链地址": [
+            "http://sns-video-bd.xhscdn.com/stream/79/110/258/01e8188c856777b44f037001969fe51c37_258.mp4"
+          ],
+          "时长": 18,
+          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512090945/91a71d43297cbb805882e66444daf152/1040g2sg31h3lcida3o705nepaju08lbhl3l9cjo!nd_prv_wgth_webp_3",
+          "动图地址": [
+            null
+          ]
+        }
+      }
+    },
+    {
+      "ts": "2025-12-09T01:48:04.932900Z",
+      "url": "https://www.xiaohongshu.com/discovery/item/691accdc000000000d00db4a?source=webshare&xhsshare=pc_web&xsec_token=ABMtt6k42ibmu57tXYWEaw7Nd1gcXNjAsaotyiDfR2Wzg=&xsec_source=pc_share",
+      "status_code": 200,
+      "message": "获取小红书作品数据成功",
+      "success": true,
+      "elapsed_ms": 3813,
+      "response_body": {
+        "message": "获取小红书作品数据成功",
+        "params": {
+          "url": "https://www.xiaohongshu.com/discovery/item/691accdc000000000d00db4a?source=webshare&xhsshare=pc_web&xsec_token=ABMtt6k42ibmu57tXYWEaw7Nd1gcXNjAsaotyiDfR2Wzg=&xsec_source=pc_share",
+          "download": false,
+          "index": null,
+          "cookie": null,
+          "proxy": null,
+          "skip": false
+        },
+        "data": {
+          "收藏数量": "10+",
+          "评论数量": "1千+",
+          "分享数量": "1千+",
+          "点赞数量": "1千+",
+          "作品标签": "鞋控的日常 男人喜欢车 汽车 男人的情怀 硬核车知识 男生开车视角 我与汽车的日常 潮酷汽车生活 男人必须有点儿爱好 带你懂车",
+          "作品ID": "691accdc000000000d00db4a",
+          "作品链接": "https://www.xiaohongshu.com/explore/691accdc000000000d00db4a",
+          "作品标题": "做男生车就知道他的品味高不高",
+          "作品描述": "#鞋控的日常[话题]# #男人喜欢车[话题]# #汽车[话题]# #男人的情怀[话题]# #硬核车知识[话题]# #男生开车视角[话题]# #我与汽车的日常[话题]# #潮酷汽车生活[话题]# #男人必须有点儿爱好[话题]# #带你懂车[话题]#",
+          "作品类型": "视频",
+          "发布时间": "2025-11-17_07:21:00",
+          "最后更新时间": "2025-11-17_07:21:00",
+          "时间戳": 1763364060.0,
+          "作者昵称": "爱鞋的铁哥",
+          "作者ID": "55fb4d2ec2bdeb263c33e5c6",
+          "作者链接": "https://www.xiaohongshu.com/user/profile/55fb4d2ec2bdeb263c33e5c6",
+          "下载地址": [
+            "https://sns-video-bd.xhscdn.com/pre_post/1040g2t031ovrjcs61aag4168l26itpe6q0c6fg0"
+          ],
+          "直链地址": [
+            "http://sns-video-bd.xhscdn.com/stream/79/110/258/01e91acca82669524f0370019a90b084bf_258.mp4"
+          ],
+          "时长": 33,
+          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512090946/dee6384c4d4b690687ae565fd7754feb/1040g00831ovrjcs61o1g4168l26itpe68bnk780!nd_prv_wlteh_webp_3",
+          "动图地址": [
+            null
+          ]
+        }
+      }
+    },
+    {
+      "ts": "2025-12-09T01:49:08.217295Z",
+      "url": "https://www.xiaohongshu.com/discovery/item/690edb3900000000070368f1?source=webshare&xhsshare=pc_web&xsec_token=ABxdfhd8AOyWxhs27OfWMATR-rAS6uMGQ2yT6r4sGFq2s=&xsec_source=pc_share",
+      "status_code": 200,
+      "message": "获取小红书作品数据成功",
+      "success": true,
+      "elapsed_ms": 3271,
+      "response_body": {
+        "message": "获取小红书作品数据成功",
+        "params": {
+          "url": "https://www.xiaohongshu.com/discovery/item/690edb3900000000070368f1?source=webshare&xhsshare=pc_web&xsec_token=ABxdfhd8AOyWxhs27OfWMATR-rAS6uMGQ2yT6r4sGFq2s=&xsec_source=pc_share",
+          "download": false,
+          "index": null,
+          "cookie": null,
+          "proxy": null,
+          "skip": false
+        },
+        "data": {
+          "收藏数量": "10+",
+          "评论数量": "10+",
+          "分享数量": "10+",
+          "点赞数量": "10+",
+          "作品标签": "交友软件 社交APP 社交软件 新社交方式 社交圈扩大 社交 唠嗑 分享爱用物 如何脱单 网恋",
+          "作品ID": "690edb3900000000070368f1",
+          "作品链接": "https://www.xiaohongshu.com/explore/690edb3900000000070368f1",
+          "作品标题": "交友软件选哪家？",
+          "作品描述": "花花世界迷人眼，分享本人及朋友玩过的多款社交软件，纯绿色#交友软件[话题]# #社交APP[话题]# #社交软件[话题]# #新社交方式[话题]# #社交圈扩大[话题]# #社交[话题]# #唠嗑[话题]# #分享爱用物[话题]# #如何脱单[话题]# #网恋[话题]#",
+          "作品类型": "视频",
+          "发布时间": "2025-11-08_11:00:54",
+          "最后更新时间": "2025-11-08_05:55:05",
+          "时间戳": 1762599654.0,
+          "作者昵称": "次1次1",
+          "作者ID": "59ec0e65e8ac2b2a4ae8d156",
+          "作者链接": "https://www.xiaohongshu.com/user/profile/59ec0e65e8ac2b2a4ae8d156",
+          "下载地址": [
+            "https://sns-video-bd.xhscdn.com/spectrum/1040g35031ok673ahl20g49upjj76bkamgt1mobg"
+          ],
+          "直链地址": [
+            "http://sns-video-bd.xhscdn.com/stream/79/110/258/01e90edb39ec4c6a4f0370019a620a164e_258.mp4"
+          ],
+          "时长": 197,
+          "预览封面地址": "http://sns-webpic-qc.xhscdn.com/202512090947/eaeb54b36f71117620dd3faeee0c8b34/spectrum/1040g34o31ok6d7c9kq1049upjj76bkam829ldt8!nd_prv_wlteh_webp_3",
+          "动图地址": [
+            null
+          ]
+        }
+      }
+    },
+    {
+      "ts": "2025-12-09T01:50:12.826079Z",
+      "url": "https://www.xiaohongshu.com/discovery/item/6905f1a3000000000302df7f?source=webshare&xhsshare=pc_web&xsec_token=ABj92H2fBhD_j9f44-93DgiULjjwBeE69aDTqaAeSKOb0=&xsec_source=pc_share",
+      "status_code": 200,
+      "message": "获取小红书作品数据成功",
+      "success": true,
+      "elapsed_ms": 4596,
+      "response_body": {
+        "message": "获取小红书作品数据成功",
+        "params": {
+          "url": "https://www.xiaohongshu.com/discovery/item/6905f1a3000000000302df7f?source=webshare&xhsshare=pc_web&xsec_token=ABj92H2fBhD_j9f44-93DgiULjjwBeE69aDTqaAeSKOb0=&xsec_source=pc_share",
+          "download": false,
+          "index": null,
+          "cookie": null,
+          "proxy": null,
+          "skip": false
+        },
+        "data": {
+          "收藏数量": "10+",
+          "评论数量": "10+",
+          "分享数量": "10+",
+          "点赞数量": "1千+",
+          "作品标签": "跑友圈 跑了就友 DRK vlog 见人不如健身 自律 健身 跑步打卡 跑步 运动",
+          "作品ID": "6905f1a3000000000302df7f",
+          "作品链接": "https://www.xiaohongshu.com/explore/6905f1a3000000000302df7f",
+          "作品标题": "妈妈这次不用担心啦",
+          "作品描述": "我妈之前看我发跑步数据 担心我心率太高 今天把配速降下来了 心率控制得也很好 有大佬也建议过我跑的心率区间不对 练的是垃圾容量 今天我全程控制着配速和心率的 22㎞跑下来体感非常舒服 继续加油！\n对了 谢谢给我拍照的兄弟~\n#跑友圈[话题]# #跑了就友[话题]# #DRK[话题]# #vlog[话题]# #见人不如健身[话题]# #自律[话题]# #健身[话题]# #跑步打卡[话题]# #跑步[话题]# #运动[话题]#",
+          "作品类型": "图集",
+          "发布时间": "2025-11-01_11:40:19",
+          "最后更新时间": "2025-11-01_11:40:20",
+          "时间戳": 1761997219.0,
+          "作者昵称": "加减法",
+          "作者ID": "5cce72270000000010024f57",
+          "作者链接": "https://www.xiaohongshu.com/user/profile/5cce72270000000010024f57",
+          "下载地址": [
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmg705n6ee8jk4jqnglmc9qo?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmg7g5n6ee8jk4jqn1fo4e28?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmg805n6ee8jk4jqne5b3948?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmg8g5n6ee8jk4jqnlfa0lg8?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmg905n6ee8jk4jqntqok99g?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmg9g5n6ee8jk4jqnmhbc9ag?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmga05n6ee8jk4jqn3unos4o?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmgag5n6ee8jk4jqnc5mrjd8?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmgb05n6ee8jk4jqn21oamao?imageView2/format/png",
+            "https://ci.xiaohongshu.com/notes_pre_post/1040g3k831obfs0ecmgbg5n6ee8jk4jqni9sg0bg?imageView2/format/png"
+          ],
+          "动图地址": [
+            "http://sns-video-bd.xhscdn.com/stream/1/10/19/01e905f15f255827010050039a3f3802fd_19.mp4",
+            "http://sns-video-bd.xhscdn.com/stream/1/10/19/01e905f15f25599c010050039a3f3801c8_19.mp4",
+            null,
+            "http://sns-video-bd.xhscdn.com/stream/1/10/19/01e905f16022f369010050039a3f381d21_19.mp4",
+            "http://sns-video-bd.xhscdn.com/stream/1/10/19/01e905f16022f467010050039a3f380d15_19.mp4",
+            "http://sns-video-bd.xhscdn.com/stream/1/10/19/01e905f161255e0d010050039a3f3804e2_19.mp4",
+            null,
+            null,
+            null,
+            null
+          ],
+          "直链地址": [
+            "http://sns-video-bd.xhscdn.com/stream/79/407/258/01e905f1627f488f4f0cb8019a3f37f54a_258.mp4"
           ]
         }
       }

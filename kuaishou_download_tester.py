@@ -49,7 +49,10 @@ def post_json(endpoint, payload, headers, timeout):
 def main():
     list_path = r'd:\multi_modal\demo_url_download\kuaishou.json'
     endpoint = 'http://36.248.221.206:4327/detail/'
-    result_path = os.path.join(os.path.dirname(list_path), 'kuaishou_detail_test_results.json')
+    result_dir = os.path.dirname(list_path)
+    current_date = datetime.datetime.now().date()
+    result_path = os.path.join(result_dir, f'kuaishou_detail_test_results_{current_date.isoformat()}.json')
+    total_path = os.path.join(result_dir, 'kuaishou_detail_test_results_total.json')
     urls = load_urls(list_path)
     if not urls:
         print('URL列表为空')
@@ -58,7 +61,12 @@ def main():
     url_iter = itertools.cycle(urls)
     window_iter = itertools.cycle(rate_windows)
     headers = {'accept': 'application/json', 'Content-Type': 'application/json'}
-    stats = {'endpoint': endpoint, 'started_at': datetime.datetime.now(datetime.UTC).isoformat().replace('+00:00', 'Z'), 'aggregate': {'total': 0, 'success': 0, 'error': 0}, 'logs': []}
+    stats = {'endpoint': endpoint, 'started_at': datetime.datetime.now().isoformat(), 'aggregate': {'total': 0, 'success': 0, 'error': 0}, 'logs': []}
+    try:
+        with open(total_path, 'r', encoding='utf-8') as f:
+            total_stats = json.load(f)
+    except Exception:
+        total_stats = {'endpoint': endpoint, 'started_at': datetime.datetime.now().isoformat(), 'aggregate': {'total': 0, 'success': 0, 'error': 0}, 'logs': []}
     stop = {'flag': False}
     def handle_sigint(sig, frame):
         stop['flag'] = True
@@ -73,6 +81,13 @@ def main():
         for i in range(count):
             if stop['flag']:
                 break
+            now_date = datetime.datetime.now().date()
+            if now_date != current_date:
+                stats['ended_at'] = datetime.datetime.now().isoformat()
+                write_results(result_path, stats)
+                current_date = now_date
+                result_path = os.path.join(result_dir, f'kuaishou_detail_test_results_{current_date.isoformat()}.json')
+                stats = {'endpoint': endpoint, 'started_at': datetime.datetime.now().isoformat(), 'aggregate': {'total': 0, 'success': 0, 'error': 0}, 'logs': []}
             url = next(url_iter)
             status_code, body_text, elapsed_ms, err = post_json(endpoint, {'text': url}, headers, 30)
             print(body_text if body_text else (err or ''))
@@ -93,7 +108,7 @@ def main():
                 stats['aggregate']['success'] += 1
             else:
                 stats['aggregate']['error'] += 1
-            log_entry = {'ts': datetime.datetime.now(datetime.UTC).isoformat().replace('+00:00', 'Z'), 'text': url, 'status_code': status_code, 'message': message, 'success': success, 'elapsed_ms': elapsed_ms}
+            log_entry = {'ts': datetime.datetime.now().isoformat(), 'text': url, 'status_code': status_code, 'message': message, 'success': success, 'elapsed_ms': elapsed_ms}
             if body_parsed is not None:
                 log_entry['response_body'] = body_parsed
             else:
@@ -102,9 +117,18 @@ def main():
                 log_entry['error'] = err
             stats['logs'].append(log_entry)
             write_results(result_path, stats)
+            total_stats['aggregate']['total'] += 1
+            if success:
+                total_stats['aggregate']['success'] += 1
+            else:
+                total_stats['aggregate']['error'] += 1
+            total_stats.setdefault('logs', []).append(log_entry)
+            write_results(total_path, total_stats)
             time.sleep(interval)
-    stats['ended_at'] = datetime.datetime.now(datetime.UTC).isoformat().replace('+00:00', 'Z')
+    stats['ended_at'] = datetime.datetime.now().isoformat()
     write_results(result_path, stats)
+    total_stats['ended_at'] = datetime.datetime.now().isoformat()
+    write_results(total_path, total_stats)
 
 if __name__ == '__main__':
     main()
